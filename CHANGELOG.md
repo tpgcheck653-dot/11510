@@ -1,6 +1,8 @@
 # Nhật ký thay đổi
 
 ## v33
+- **Trợ lý hỏi đáp** (`js/chat.js`, linh vật Mèo LTIA (ảnh `assets/mascot.webp`) ở góc phải dưới): gõ mã thiết bị (BHS, tủ điện, thang, VDGS, PBB, HVAC, bãi đỗ) hoặc hỏi tự do; trả về toàn bộ thông tin kèm nguồn trích (file Excel và dòng, bản vẽ, giấy chứng nhận kiểm định, sổ tay O&M có số trang). Chạy trên trình duyệt, không gửi dữ liệu ra ngoài.
+- Mở rộng khung nội dung trang ASE và HVAC cho cân đối với màn hình rộng.
 - HVAC viết lại thành module riêng của web (`js/hvac.js`, `data/hvac.json`), cùng giao diện với hệ thang: tìm mã/model/hồ sơ, lọc theo loại, tầng, vị trí; chi tiết thiết bị; xem bản vẽ có kéo, phóng to và vòng sáng nhấp nháy tại vị trí. Bỏ trang HVAC nhúng cũ (`hvac/index.html`, `hvac/data`, `hvac/img`, `hvac/photos`); giữ `hvac/pages/` (282 bản vẽ WebP).
 - Sửa lỗi lệch vị trí trên bản đồ VDGS: khôi phục ảnh nền gốc 2100x1350 (trang này định vị bằng điểm ảnh nên không được thu nhỏ ảnh).
 - Sơ đồ tổ chức: chữ trong ô nền sáng đậm hơn, đọc rõ ở chế độ tối.
