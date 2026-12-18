@@ -1,5 +1,10 @@
 # Nhật ký thay đổi
 
+## v33
+- Sửa lỗi lệch vị trí trên bản đồ VDGS: khôi phục ảnh nền gốc 2100x1350 (trang này định vị bằng điểm ảnh nên không được thu nhỏ ảnh).
+- Sơ đồ tổ chức: chữ trong ô nền sáng đậm hơn, đọc rõ ở chế độ tối.
+- Gộp VDGS và PBB lại thành một hệ **ASE** gồm hai thẻ (VDGS, PBB). HVAC vẫn là hệ riêng.
+
 ## v32
 - Sơ đồ tổ chức: ghi chức danh "Tạm giao quyền đội trưởng" và "Tạm giao quyền đội phó" (đặt `"tamgiao": false` trong `data/orgchart.json` để trở về chức danh chính thức).
 - Thêm **Hệ thống HVAC** (`hvac/`): 1.409 thiết bị AHU, FCU, quạt, lọc theo loại và tầng, vị trí trên 282 bản vẽ mặt bằng và sơ đồ nguyên lý (WebP 3200 px, `hvac/pages/`). Nhúng trong ô HVAC ở màn hình chính, có nút Mở toàn màn hình.
