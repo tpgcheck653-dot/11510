@@ -30,9 +30,14 @@
 </div>
 <div id="sys-dev" hidden><button class="btn back" type="button" data-sys="">← Tất cả hệ thống</button><div class="empty soonx"><b id="devt">Hạng mục</b><br>Hạng mục này đang được phát triển, sẽ cập nhật thông tin sau.</div><div id="devbody"></div></div>
 <div id="sys-ase" hidden><button class="btn back" type="button" data-sys="">← Tất cả hệ thống</button><div class="asebar"><div class="asetabs" id="asetabs"><button class="btn tab on" type="button" data-a="vdgs"><span>Đầu dẫn đỗ VDGS<small>Bản đồ 42 vị trí · Mô hình 3D · S/N · Toạ độ</small></span></button><button class="btn tab" type="button" data-a="pbb"><span>Cầu dẫn PBB<small>64 cầu · 32 vị trí đỗ · Mô hình 3D · Thông số</small></span></button></div><a class="btn" id="aseopen" href="ase/vdgs.html" target="_blank" rel="noopener">Mở toàn màn hình</a></div><div id="asebox" class="asebox"></div></div>
-<div id="sys-hvac" hidden><button class="btn back" type="button" data-sys="">← Tất cả hệ thống</button><div class="asebar"><span></span><a class="btn" id="open-hvac" href="hvac/index.html" target="_blank" rel="noopener">Mở toàn màn hình</a></div><div id="box-hvac" class="asebox"></div></div>
+<div id="sys-hvac" hidden><button class="btn back" type="button" data-sys="">← Tất cả hệ thống</button>
+<div class="sb"><input id="hq" type="search" autocomplete="off" spellcheck="false" placeholder="Tìm mã, model, hồ sơ (AHU-201, FCU-111-COR-25, EAF-PIT-C-14)" aria-label="Mã thiết bị HVAC"></div>
+<div class="flt"><select id="hty" aria-label="Loại"></select><select id="hfl" aria-label="Tầng"></select><select id="hlo" aria-label="Vị trí trên bản vẽ"></select></div>
+<p class="hint" id="hcnt"></p>
+<section id="hres"></section>
+</div>
 </div></main>
 <footer class="foot"><b>Cảng hàng không quốc tế Long Thành</b> · Tra cứu thiết bị theo hệ thống<br>Đội Cơ điện lạnh · Trung tâm Khai thác ga</footer>
 <script src="js/pack.js"></script><script src="js/app.js"></script><script src="js/quanly.js"></script>
 <script src="js/om.js"></script>
-<script src="js/thang.js"></script><script src="js/ase.js"></script><script src="js/orgchart.js"></script></body></html>
+<script src="js/thang.js"></script><script src="js/ase.js"></script><script src="js/hvac.js"></script><script src="js/orgchart.js"></script></body></html>

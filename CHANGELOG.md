@@ -1,6 +1,7 @@
 # Nhật ký thay đổi
 
 ## v33
+- HVAC viết lại thành module riêng của web (`js/hvac.js`, `data/hvac.json`), cùng giao diện với hệ thang: tìm mã/model/hồ sơ, lọc theo loại, tầng, vị trí; chi tiết thiết bị; xem bản vẽ có kéo, phóng to và vòng sáng nhấp nháy tại vị trí. Bỏ trang HVAC nhúng cũ (`hvac/index.html`, `hvac/data`, `hvac/img`, `hvac/photos`); giữ `hvac/pages/` (282 bản vẽ WebP).
 - Sửa lỗi lệch vị trí trên bản đồ VDGS: khôi phục ảnh nền gốc 2100x1350 (trang này định vị bằng điểm ảnh nên không được thu nhỏ ảnh).
 - Sơ đồ tổ chức: chữ trong ô nền sáng đậm hơn, đọc rõ ở chế độ tối.
 - Gộp VDGS và PBB lại thành một hệ **ASE** gồm hai thẻ (VDGS, PBB). HVAC vẫn là hệ riêng.

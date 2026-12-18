@@ -21,10 +21,8 @@ function show(k){
  const o=document.getElementById('aseopen');if(o)o.href=TABS[k].src;
  cur=k;
 }
-let hv=0;
 window.aseInit=function(s){
- if(s==='hvac'){const box=document.getElementById('box-hvac');if(box&&!hv){hv=1;box.innerHTML='<iframe class="aseframe" src="hvac/index.html" title="Tra cứu hệ thống HVAC" loading="eager" allow="fullscreen"></iframe><p class="hint">Gõ mã như AHU-201, FCU-111-COR-25, EAF-PIT-C-14 hoặc chọn loại và tầng để xem thông số và vị trí trên bản vẽ.</p>'}return}
- if(!cur)show('vdgs');
+  if(!cur)show('vdgs');
 };
 document.addEventListener('click',e=>{const b=e.target.closest('#asetabs .btn');if(b)show(b.dataset.a)});
 })();
